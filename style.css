@@ -88,6 +88,7 @@ a{
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: 50px 100px;
+    margin-bottom: 20px;
 }
 p{
     font-size: 40px;
@@ -112,7 +113,14 @@ p{
     border-radius: 23px;
     color: white;
 }
-.down.sec{
+.down-sec{
     display: grid;
     grid-template-columns: 1fr 1fr;
+    padding: 100px 90px;
+}
+h2{
+    font-size: 30px;
+}
+p{
+    font-size: 15px;
 }
